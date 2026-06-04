@@ -1,0 +1,31 @@
+Company,Vertical,Country_HQ_MajorOps,Segment,Target_Personas,Why_Fits_EarlyStage_ICP,Priority_Tier
+Atento,BPO/Call Center,Brazil / MX-CO-PE-AR,Outsourced Collections,"GM/Owner, Head of Collections, Commercial Manager","Largest pure-play BPO in LatAm; dedicated Credit Management & Collections line for banks/telcos; huge outbound early-stage volume",1
+Teleperformance LatAm,BPO/Call Center,France / MX-CO,Outsourced Collections,"GM/Owner, Head of Collections, Commercial Manager","Global #1 CX; runs high-volume first-party and early-mora collections for regional banks and carriers",1
+Konecta,BPO/Call Center,Spain / CO-PE-MX-AR,Outsourced Collections,"GM/Owner, Head of Collections, Commercial Manager","Major LatAm agency with strong early-recovery (recobro temprano) practice - pre-mora and mora 1-90",1
+Sutherland Global LatAm,BPO/Call Center,US / CO-MX,Outsourced Collections,"GM/Owner, Head of Collections, Head of Digital Transformation","Large nearshore footprint; finance and collections vertical for regional and NA lenders",1
+GSS / Covisian LatAm,BPO/Call Center,Spain / CO-PE-CL,Outsourced Collections,"GM/Owner, Head of Collections, Commercial Manager","Big regional CX + collections operator concentrated in telco and banking billing reminders",1
+Grupo COS,BPO/Call Center,Colombia / MX,Outsourced Collections,"GM/Owner, Head of Collections, Commercial Manager","Explicit Sales/Collections/Recovery BPO line across banking, insurance, telco",1
+Pentafon,BPO/Call Center,Mexico,Outsourced Collections,"GM/Owner, Head of Collections, Commercial Manager","One of Mexico's largest homegrown contact centers; heavy cobranza temprana campaigns",1
+Emtelco / Multienlace,BPO/Call Center,Colombia,Outsourced Collections,"GM/Owner, Head of Collections, Commercial Manager","Major Colombian BPO with bank + telco early-arrears collections desks",1
+Stratton,BPO/Call Center,Argentina / MX-CL,Outsourced Collections,"GM/Owner, Head of Collections, Commercial Manager","Collections-specialist agency handling early delinquency portfolios for banks/retail",2
+iEnergizer / Allsec LatAm,BPO/Call Center,Multi / MX-CO,Outsourced Collections,"GM/Owner, Head of Collections","Outsourced AR and early-stage collections for financial services",2
+BBVA Mexico,Bank,Mexico,In-house + Externalized,"Head of Collections, Head of Digital Transformation","#1 bank in Mexico by assets (~219B USD); enormous consumer/card book = huge pre-mora reminder volume",1
+Banorte,Bank,Mexico,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Largest Mexican-owned bank; big retail/auto/card portfolio, internal + outsourced early collections",1
+Santander Mexico,Bank,Mexico,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Top-3 retail bank; mass consumer lending = high early-delinquency call volume",1
+Grupo Aval (Banco de Bogota/Occidente),Bank,Colombia,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Largest financial conglomerate in Colombia; massive retail credit base",1
+Banco de Credito del Peru (BCP/Credicorp),Bank,Peru,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Dominant Peruvian retail bank; large micro/consumer lending = early-mora outbound",1
+Banco de Chile,Bank,Chile,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Top Chilean retail bank; high recurring consumer-credit volume",1
+Banco BCI,Bank,Chile,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Top-tier Chilean bank (~90B USD); large card/consumer book",2
+Nubank (Nu Mexico/Colombia),FinTech,Brazil-origin / MX-CO,In-house Digital,"Head of Digital Transformation, Head of Collections","Fast-scaling fintech card lender; digital-first; ideal for automating preventive payment reminders",1
+Mercado Pago (Mercado Libre Credito),FinTech,Argentina / pan-LatAm,In-house Digital,"Head of Digital Transformation, Head of Collections","Huge BNPL/consumer-credit arm; volumes ideal for automated pre-mora nudges",1
+Banco Macro,Bank,Argentina,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Largest domestic-capital Argentine bank; broad retail/payroll lending",2
+Claro (America Movil),Telco,Mexico / pan-LatAm,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Largest carrier in LatAm; tens of millions postpaid accounts = enormous pre-mora billing reminders",1
+Telefonica / Movistar,Telco,Spain / MX-CO-CL-PE-AR,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Second-largest regional operator; high postpaid early collections volume",1
+Telmex / Telcel,Telco,Mexico,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Dominant Mexican fixed + mobile; massive recurring-bill base",1
+TIM Brasil,Telco,Brazil,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Major carrier; large postpaid arrears volume",2
+WOM,Telco,Chile / CO,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Aggressive challenger telco; growing postpaid base needing early-arrears automation",2
+Entel,Telco,Chile / PE,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Leading Andean operator; high recurring billing volume",2
+MAPFRE LatAm,Insurance,Spain / MX-CO-BR,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Largest insurer in LatAm; recurring premium collection = strong pre-mora fit",1
+Grupo Sura / Suramericana,Insurance,Colombia,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Major regional insurer; premium-reminder volume across multiple countries",2
+GNP Seguros,Insurance,Mexico,In-house + Externalized,"Head of Collections, Head of Digital Transformation","Largest Mexican-owned insurer; recurring premium collections",2
+Rappi (RappiCard/RappiPay),FinTech,Colombia / pan-LatAm,In-house Digital,"Head of Digital Transformation, Head of Collections","Super-app fintech with fast-growing card book; ideal early-stage digital collections use case",1
